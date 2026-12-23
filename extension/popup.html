@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Báo cáo công việc VATM</title>
+<style>
+  body { width: 520px; margin: 0; padding: 16px; box-sizing: border-box; font: 15px/1.45 system-ui, sans-serif; color: #1b2733; background: #fff; }
+  h1 { font-size: 17px; margin: 0 0 12px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { font: inherit; padding: 7px 12px; border: 1px solid #9aa9b8; border-radius: 6px; background: #fff; color: inherit; cursor: pointer; }
+  button:hover { background: #eef3f8; }
+  button:focus-visible { outline: 3px solid #7db4e6; }
+  #read { background: #0b5394; border-color: #0b5394; color: #fff; }
+  #read:hover { background: #08406f; }
+  #status { margin: 12px 0; white-space: pre-line; }
+  #status.warn { color: #9c3b00; }
+  textarea { width: 100%; height: 300px; box-sizing: border-box; font: 14px/1.45 "Times New Roman", serif; padding: 8px; border: 1px solid #9aa9b8; border-radius: 6px; margin-bottom: 8px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<h1>Báo cáo công việc VATM</h1>
+<div class="buttons">
+  <button id="open">Mở trang Công việc</button>
+  <button id="read">Đọc trang này</button>
+</div>
+<p id="status" role="status">Đăng nhập, mở trang Công việc rồi bấm "Đọc trang này".</p>
+<div id="result" hidden>
+  <textarea id="report" aria-label="Nội dung báo cáo"></textarea>
+  <div class="buttons">
+    <button id="copy">Chép báo cáo</button>
+    <button id="reset">Làm lại từ đầu</button>
+  </div>
+</div>
+<div class="buttons"><button id="raw" hidden>Chép chữ gốc của trang</button></div>
+<script src="extract.js"></script>
+<script src="report.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

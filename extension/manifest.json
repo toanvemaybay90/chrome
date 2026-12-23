@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Báo cáo công việc VATM",
+  "version": "0.1.0",
+  "description": "Đọc mục Công việc tôi xử lý chính trên Văn phòng điện tử và lập báo cáo. Chỉ đọc, không gửi dữ liệu đi đâu.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Báo cáo công việc VATM" }
+}
